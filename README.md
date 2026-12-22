@@ -11,6 +11,7 @@ directory, such as `skills/api-diff/agents/openai.yaml` for Codex.
 | [browser-check](skills/browser-check/SKILL.md) | Validate a change in Firefox and Chromium. |
 | [orchestrate](skills/orchestrate/SKILL.md) | Split the M1 section of `PLAN.md` into small pull requests with T3 Code. |
 | [status](skills/status/SKILL.md) | Show local and Tailscale service availability and Git status. |
+| [verify-proxy](skills/verify-proxy/SKILL.md) | Verify expected HTTP(S) requests in existing local proxy captures. |
 
 ## Install
 
