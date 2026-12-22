@@ -1,9 +1,9 @@
 ---
-name: verify-mitmproxy-captures
-description: Verify that an expected HTTP(S) request from an application the user controls appears in existing local mitmproxy captures, and check its method and response status.
+name: verify-proxy
+description: Use when the user asks to check HTTP(S) requests in an existing local proxy capture.
 ---
 
-# Verify mitmproxy captures
+# Verify proxy requests
 
 Use the expected hostname, exact URL path without query, and a narrow time window with an explicit timezone. Compare the captured method and status with the expected values. Check that the host, path, and window identify the user's application before inspecting flows. Request any missing scope needed to distinguish the traffic.
 
